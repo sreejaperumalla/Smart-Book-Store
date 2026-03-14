@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Bookstore</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <h1> Smart Bookstore</h1>
+
+        <div class="controls">
+
+            <input type="text" id="search" placeholder="Search books">
+
+            <select id="authorFilter">
+                <option value="all">All Authors</option>
+                <option value="J.K Rowling">J.K Rowling</option>
+                <option value="George Orwell">George Orwell</option>
+                <option value="Paulo Coelho">Paulo Coelho</option>
+                <option value="James Clear">James Clear</option>
+                <option value="Stephen King">Stephen King</option>
+                <option value="Agatha Christie">Agatha Christie</option>
+                <option value="Dan Brown">Dan Brown</option>
+                <option value="Yuval Noah Harari">Yuval Noah Harari</option>
+                <option value="Robert Kiyosaki">Robert Kiyosaki</option>
+                <option value="Colleen Hoover">Colleen Hoover</option>
+
+            </select>
+            </select>
+
+            <button id="cartBtn">
+                🛒 Cart (<span id="cartCount">0</span>)
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <section class="hero">
+
+        <h2>Discover Your Next Favorite Book</h2>
+        <p>Explore bestselling books from top authors</p>
+
+    </section>
+
+
+    <section id="bookContainer" class="book-container"></section>
+
+
+
+    <!-- CART PAGE -->
+
+    <div class="cart-page" id="cartPage">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <div id="cartSection">
+
+            <div id="cartItems" class="cart-items"></div>
+
+            <div class="cart-summary">
+
+                <h3>Total Amount</h3>
+
+                <p>₹ <span id="cartTotal">0</span></p>
+
+                <button onclick="showPayment()">Proceed to Payment</button>
+                <button onclick="closeCart()">Continue Shopping</button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PAYMENT SECTION -->
+
+        <div id="paymentSection" class="payment-section">
+
+            <h2>💳 Payment Details</h2>
+
+            <input type="text" placeholder="Card Number">
+            <input type="text" placeholder="Card Holder Name">
+            <input type="text" placeholder="Expiry Date">
+            <input type="text" placeholder="CVV">
+
+            <div class="payment-buttons">
+
+                <button onclick="payNow()">Pay Now</button>
+                <button onclick="backToCart()">Back to Cart</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
